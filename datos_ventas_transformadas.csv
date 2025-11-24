@@ -1,0 +1,7 @@
+﻿ID_Pedido,Fecha_Pedido,ID_Cliente,Producto,Cantidad,Precio_Unitario,Pais,Ingreso_Total,Mes_Pedido
+1001,2025-01-05,C001,Laptop,1.0,1200.5,México,1200.5,Enero
+1002,2025-01-06,C002,Teclado,2.0,80.0,España,160.0,Enero
+1003,2025-01-06,C003,Monitor,1.0,250.0,México,250.0,Enero
+1004,2025-01-07,C001,Mouse,1.0,25.0,México,25.0,Enero
+1005,2025-01-08,C004,Laptop,1.0,1200.5,Colombia,1200.5,Enero
+1007,2025-01-10,C005,Monitor,2.0,250.0,México,500.0,Enero

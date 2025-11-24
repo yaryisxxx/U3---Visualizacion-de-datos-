@@ -1,0 +1,10 @@
+ID_Pedido,Fecha_Pedido,ID_Cliente,Producto,Cantidad,Precio_Unitario,Pais
+1001,2025-01-05,C001,Laptop,1,$1200.50,México
+1002,2025-01-06,C002,Teclado,2,$80.00,Espana
+1003,2025-01-06,C003,Monitor,1,$250.00,Mexico
+1004,2025-01-07,C001,Mouse,1,$25.00,México
+1005,2025-01-08,C004,Laptop,1,$1200.50,Colombia
+1006,2025-01-09,,Cable HDMI,3,$15.00,Argentina
+1007,2025-01-10,C005,Monitor,2,$250.00,México
+1001,2025-01-05,C001,Laptop,1,$1200.50,México
+1008,2025-01-11,C006,Silla Gamer,,$199.99,Chile
